@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARUNG MALAM — Kunci yang Hilang</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b0e1d; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; overflow: hidden;
+         font-family: Georgia, 'Times New Roman', serif; }
+  #frame { position: relative; width: min(100vw, 160vh); }
+  canvas { display: block; width: 100%; height: auto; cursor: none;
+           box-shadow: 0 0 80px rgba(0,0,0,.8); background: #141a33; }
+</style>
+</head>
+<body>
+<div id="frame">
+  <canvas id="game" width="1280" height="800"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
