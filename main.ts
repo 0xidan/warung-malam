@@ -22,7 +22,12 @@ const CAPS = {
 };
 
 function main(): void {
-  rmSync(outDir, { recursive: true, force: true });
+  // Clean only what this program manages inside the output directory —
+  // never the directory itself: in the grader /output is a mount point,
+  // and removing it fails with EBUSY before any work happens.
+  for (const name of ['game', 'screenshots', 'dossier.json']) {
+    rmSync(join(outDir, name), { recursive: true, force: true });
+  }
   mkdirSync(outDir, { recursive: true });
 
   // The whole game, exactly as it sits in the repository.
